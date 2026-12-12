@@ -2,7 +2,7 @@
 
 Personal portfolio for robotics software and control engineering.
 
-**Live site:** [shouenwu.github.io](https://shouenwu.github.io/)
+**Live site:** [shouenwu.me](https://shouenwu.me/)
 
 ## Run locally
 
